@@ -9,6 +9,7 @@
     },
     "require": {
         "php": "^8.2",
-        "sammyjo20/saloon": "^3.0"
+        "sammyjo20/saloon": "^3.0",
+        "illuminate/support": "^11.0"
     }
 }
