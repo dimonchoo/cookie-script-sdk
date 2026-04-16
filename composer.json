@@ -1,0 +1,14 @@
+{
+    "name": "dimonchoo/cookie-script-sdk",
+    "description": "PHP SDK for Cookie-Script API",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "CookieScript\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.2",
+        "sammyjo20/saloon": "^3.0"
+    }
+}
